@@ -1,4 +1,4 @@
-# SysSentinel - Ngày 1
+# SysSentinel
 
 Solution: Core (models/interfaces) -> Data (SQLite) -> UI (WPF, MVVM, DI).
 
